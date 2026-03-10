@@ -1,0 +1,7 @@
+# XTDB 2.0 for local development. App connects to localhost:5432.
+services:
+  xtdb:
+    image: ghcr.io/xtdb/xtdb:2.0.0
+    ports:
+      - "5432:5432"   # Postgres wire (app connects here)
+      - "8080:8080"   # healthz / monitoring
